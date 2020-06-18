@@ -3,10 +3,10 @@
      * Home Page, About Page, Plan Visit Page, Explore Page,  Gallery, Contact Us,  
 
 2. Support donations & online ticketing
-     *Payment gateway - Paypal Sandbox, Stripe, (other payment processors) 
-     *Customers need to be able to enter any & all required input for payments. 
-     *Various types of supports available: One time donations, Recurring donations
-     *All donations go in one fund for simplicity - not separate funds for each individual park.  
+     * Payment gateway - Paypal Sandbox, Stripe, (other payment processors) 
+     * Customers need to be able to enter any & all required input for payments. 
+     * Various types of supports available: One time donations, Recurring donations
+     * All donations go in one fund for simplicity - not separate funds for each individual park.  
 
 3. Integrate with popular social media platforms
      *Embed posts from either twitter or Instagram. (Use the API) 
@@ -31,9 +31,9 @@
      Guess that animal / plant - features pics/facts and you guess the animal or plant. 
      You could pull images from 
 
-     *Game 4 - Park Scavenger Hunt 
+     * Game 4 - Park Scavenger Hunt 
 
-     *Game 5 - Media Challenge - Share your experience 
+     * Game 5 - Media Challenge - Share your experience 
      Have a challenge, to see who can capture the best views of the parks & animals. 
      Implement the social media through this. Feature the posts on the website. 
      Extend it past just images. Like share your story of your experience at the parks. 
@@ -52,7 +52,7 @@
 Additional Requirements: 
 1. SSL Certificate - Website must be secure
 2. Users to handle
-     *Global Administrator (staff), Anonymous User, Logged in (Parent/Adult, kid, teen)
+     * Global Administrator (staff), Anonymous User, Logged in (Parent/Adult, kid, teen)
 3. WCAG compliance? Follow usability & accessibility design principles. [Low Priority Level]
 4. Site must be responsive. 
 5. Complete full testing for site. 
