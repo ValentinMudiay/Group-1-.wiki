@@ -26,7 +26,7 @@
      * Game 2 - Bingo
      Park Bingo - Different boards for different states / regions. 
 
-     * Game 3 - Guess the Park
+     * Game 3 - Guess It
      Guess that park - features images/facts/events and people have to guess the park
      Guess that animal / plant - features pics/facts and you guess the animal or plant. 
      You could pull images from 
