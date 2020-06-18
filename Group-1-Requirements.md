@@ -9,10 +9,10 @@
      * All donations go in one fund for simplicity - not separate funds for each individual park.  
 
 3. Integrate with popular social media platforms
-     *Embed posts from either twitter or Instagram. (Use the API) 
-     *Can not just have buttons coded in the page. Have a section for social media. 
+     * Embed posts from either twitter or Instagram. (Use the API) 
+     * Can not just have buttons coded in the page. Have a section for social media. 
      * Maybe create a side column that has twitter feed flowing through it. 
-     *Or pull image/video posts on Instagram to display on the website
+     * Or pull image/video posts on Instagram to display on the website
 
 4. Provide some type of interactive “gaming” experience that appeals to teen/young adults which allows users to track parks visited
      * Has to handle two main cases. 1) User with account 2) Guest/Anonymous Account 
