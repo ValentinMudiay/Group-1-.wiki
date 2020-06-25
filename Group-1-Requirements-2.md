@@ -1,5 +1,5 @@
 # **Client Requirements**
-## Website Accounts
+### Website Accounts
 1. Provide .com domain for the website. 
 2. Have web hosting set up for the website. 
 3. Provide clients with an administrator account setup with admin rights and permission to edit and modify contents of the website.
